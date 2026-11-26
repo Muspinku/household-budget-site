@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger is a simple household budget planner: plan a monthly budget, check the 50/30/20 rule, compare spending with national benchmarks, and track savings goals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">Household Budget Planner</span>
+    </a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/planner" data-route="planner">Planner</a>
+      <a href="#/benchmarks" data-route="benchmarks">Benchmarks</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/guides" data-route="guides">Guides</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<noscript><p class="wrap noscript-note">HomeLedger needs JavaScript turned on to show your budget pages.</p></noscript>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> — a household budget planner. The sample household on this site is example data for illustration.</p>
+    <p>National figures come from BPS (Statistics Indonesia), Susenas 2025 and national accounts 2025. Figures are shown for education and comparison only; this site gives no financial advice.</p>
+    <p class="foot-small">Works fully offline from its own files. Your edits are saved only in this browser.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="router.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
